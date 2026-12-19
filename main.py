@@ -25,8 +25,12 @@ def write_entry(text: str) -> Path:
     return target
 
 
+def entry_text() -> str:
+    return ENTRY_TEXT
+
+
 def main() -> None:
-    write_entry(ENTRY_TEXT)
+    write_entry(entry_text())
 
 
 if __name__ == "__main__":
